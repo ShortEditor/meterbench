@@ -1,0 +1,32 @@
+[
+  {
+    "name": "label_corruption",
+    "cases": 300,
+    "caught": 300
+  },
+  {
+    "name": "renderer_fault_digit_7",
+    "cases": 148,
+    "caught": 148
+  },
+  {
+    "name": "renderer_fault_digit_6",
+    "cases": 139,
+    "caught": 139
+  },
+  {
+    "name": "renderer_fault_digit_4",
+    "cases": 150,
+    "caught": 150
+  },
+  {
+    "name": "renderer_fault_digit_9",
+    "cases": 154,
+    "caught": 154
+  },
+  {
+    "name": "unmutated_control",
+    "cases": 300,
+    "agree": 300
+  }
+]
